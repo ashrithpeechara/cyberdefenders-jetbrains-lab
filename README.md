@@ -1,4 +1,4 @@
-<h1 align="center"> CyberDefenders – DFIR Investigations </h1>
+<h1 align="center">CyberDefenders – DFIR Investigations</h1>
 
 <p align="center">
   <strong>Digital Forensics | Incident Response | Network Security</strong>
@@ -70,8 +70,11 @@ cyberdefenders-jetbrains-lab/
 ├── README.md
 │
 └── CyberDefenders/
+    ├── README.md
+    │
     └── JetBrains-Lab/
         ├── README.md
+        │
         ├── evidence/
         │   ├── README.md
         │   └── JET-*.png
