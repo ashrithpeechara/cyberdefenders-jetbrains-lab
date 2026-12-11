@@ -360,3 +360,11 @@ cyberdefenders-jetbrains-lab/
   <br/>
   <sub>Investigation documentation prepared for educational and portfolio purposes.</sub>
 </p>
+---
+
+## Additional Investigation Resources
+
+- [IOC Collection (CSV)](iocs/ioc-list.csv)
+- [IOC Documentation](iocs/README.md)
+- [Investigation Timeline](notes/investigation-timeline.md)
+- [Evidence Catalogue](evidence/README.md)

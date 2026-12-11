@@ -76,6 +76,10 @@ cyberdefenders-jetbrains-lab/
         │   ├── README.md
         │   └── JET-*.png
         │
+        ├── iocs/
+        │   ├── README.md
+        │   └── ioc-list.csv
+        │
         └── notes/
             └── investigation-timeline.md
 ```

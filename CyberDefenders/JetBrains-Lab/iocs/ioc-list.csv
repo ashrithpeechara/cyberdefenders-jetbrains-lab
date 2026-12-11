@@ -1,11 +1,11 @@
-indicator_type,indicator_value,description,context,confidence,evidence
-IPv4,23.158.56.196,Attacker IP address,External source observed in suspicious TeamCity traffic,High,PCAP analysis
-IPv4,172.31.25.119,Victim TeamCity server,Target server involved in the investigation,High,PCAP analysis
-Port,8111,TeamCity service port,Application traffic observed during investigation,High,Network traffic
-URI Pattern,/hax?jsp=/app/rest/users;.jsp,TeamCity exploitation endpoint pattern,Associated with unauthorized account activity,High,HTTP analysis
-Filename,NSt8bHTg.zip,Suspicious plugin archive,Uploaded to the TeamCity environment,High,HTTP stream
-Filename,NSt8bHTg.jsp,JSP webshell file,Associated with malicious plugin deployment,High,HTTP stream
-URI Pattern,/plugins/NSt8bHTg/NSt8bHTg.jsp,Webshell endpoint,Used for subsequent command execution,High,HTTP analysis
-File Path,/tmp/Creds.txt,Credential-related file,Modified during post-exploitation activity,High,HTTP stream
-CVE,CVE-2024-27198,TeamCity authentication bypass vulnerability,Associated with initial exploitation,High,Investigation findings
-MITRE ATT&CK,T1565.001,Stored Data Manipulation,Associated with credential file manipulation,High,Investigation findings
+record_type,indicator_type,indicator_value,description,context,confidence,evidence
+Network IOC,IPv4,23.***.**.***,Attacker IP address,External source observed in suspicious TeamCity traffic,High,PCAP analysis
+Contextual Asset,IPv4,172.31.**.***,Victim TeamCity server,Target infrastructure in the investigated environment,High,PCAP analysis
+Service Metadata,Port,8111,TeamCity service port,Application service observed during investigation,High,Network traffic
+Network IOC,URI Pattern,/hax?jsp=/app/rest/users;[REDACTED],TeamCity exploitation endpoint pattern,Associated with unauthorized account activity,High,HTTP analysis
+File Artifact,Filename,NSt8****.zip,Suspicious plugin archive,Uploaded to the TeamCity environment,High,HTTP stream
+File Artifact,Filename,NSt8****.jsp,JSP webshell file,Associated with malicious plugin deployment,High,HTTP stream
+Network IOC,URI Pattern,/plugins/[REDACTED]/[REDACTED].jsp,Webshell endpoint,Associated with subsequent command execution,High,HTTP analysis
+Forensic Artifact,File Path,/tmp/[REDACTED].txt,Credential-related file,Modified during post-exploitation activity,High,HTTP stream
+Vulnerability Reference,CVE,CVE-2024-27***,TeamCity authentication bypass vulnerability,Associated with initial exploitation,High,Investigation findings
+ATT&CK Reference,MITRE ATT&CK,T1565.***,Stored Data Manipulation,Associated with credential file manipulation,High,Investigation findings
