@@ -6,6 +6,7 @@
   Practical investigations, technical analysis, and evidence-based reporting.
 </p>
 
+- [Official CyberDefenders Challenge – JetBrains Lab](https://cyberdefenders.org/blueteam-ctf-challenges/jetbrains/)
 ---
 
 ## About This Repository
