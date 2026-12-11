@@ -1,4 +1,4 @@
-<h1 align="center"> # JetBrains Lab – Network Forensics Investigation </h1>
+<h1 align="center"> JetBrains Lab – Network Forensics Investigation </h1>
 
 <p align="center">
   <strong>CyberDefenders | Digital Forensics & Incident Response</strong>
