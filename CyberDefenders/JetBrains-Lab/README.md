@@ -368,3 +368,18 @@ cyberdefenders-jetbrains-lab/
 - [IOC Documentation](iocs/README.md)
 - [Investigation Timeline](notes/investigation-timeline.md)
 - [Evidence Catalogue](evidence/README.md)
+
+## Investigation Scope and Limitations
+
+This investigation was conducted using the network packet capture provided by the CyberDefenders challenge.
+
+The findings are based on observable network communications, HTTP request/response analysis, and artifacts reconstructed from the available traffic.
+
+The following limitations apply:
+
+- Endpoint disk and memory images were not independently acquired.
+- Findings are limited to activity represented in the supplied packet capture.
+- The observed command output indicates root-level execution in the observed environment; it does not independently establish host-level compromise.
+- Docker-related activity demonstrated an attempted container escape, but successful escape was not established.
+
+These limitations should be considered when interpreting the investigation findings.
