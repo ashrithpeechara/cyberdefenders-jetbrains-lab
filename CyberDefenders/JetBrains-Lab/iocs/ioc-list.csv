@@ -1,0 +1,11 @@
+indicator_type,indicator_value,description,context,confidence,evidence
+IPv4,23.158.56.196,Attacker IP address,External source observed in suspicious TeamCity traffic,High,PCAP analysis
+IPv4,172.31.25.119,Victim TeamCity server,Target server involved in the investigation,High,PCAP analysis
+Port,8111,TeamCity service port,Application traffic observed during investigation,High,Network traffic
+URI Pattern,/hax?jsp=/app/rest/users;.jsp,TeamCity exploitation endpoint pattern,Associated with unauthorized account activity,High,HTTP analysis
+Filename,NSt8bHTg.zip,Suspicious plugin archive,Uploaded to the TeamCity environment,High,HTTP stream
+Filename,NSt8bHTg.jsp,JSP webshell file,Associated with malicious plugin deployment,High,HTTP stream
+URI Pattern,/plugins/NSt8bHTg/NSt8bHTg.jsp,Webshell endpoint,Used for subsequent command execution,High,HTTP analysis
+File Path,/tmp/Creds.txt,Credential-related file,Modified during post-exploitation activity,High,HTTP stream
+CVE,CVE-2024-27198,TeamCity authentication bypass vulnerability,Associated with initial exploitation,High,Investigation findings
+MITRE ATT&CK,T1565.001,Stored Data Manipulation,Associated with credential file manipulation,High,Investigation findings
