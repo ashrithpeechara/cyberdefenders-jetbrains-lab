@@ -1,42 +1,95 @@
-# CyberDefenders — Blue Team Investigations
+# CyberDefenders – DFIR Investigations
 
-A collection of hands-on Blue Team, Digital Forensics and Incident Response (DFIR) investigations completed through CyberDefenders challenges.
+<p align="center">
+  <strong>Digital Forensics | Incident Response | Network Security</strong>
+  <br/>
+  Practical investigations, technical analysis, and evidence-based reporting.
+</p>
 
-## Investigations
+---
 
-| Challenge | Category | Tools | Status |
-|---|---|---|---|
-| [JetBrains Lab](CyberDefenders/JetBrains-Lab/README.md) | Network Forensics | Wireshark, CyberChef | Completed (9/9) |
+## About This Repository
 
-## Skills Demonstrated
+This repository documents my practical learning and investigations in Digital Forensics and Incident Response (DFIR).
 
-- PCAP and network traffic analysis
-- HTTP request and response investigation
-- TCP stream reconstruction
-- Webshell identification and analysis
-- Incident timeline reconstruction
-- Credential manipulation detection
-- MITRE ATT&CK mapping
-- Container escape attempt analysis
+It focuses on analyzing digital evidence, investigating suspicious activity, reconstructing attack sequences, and documenting technical findings through structured investigation reports.
 
-## Tools
+The objective is to demonstrate practical forensic investigation skills through hands-on security challenges and evidence-based analysis.
 
-- Wireshark
-- CyberChef
-- MITRE ATT&CK
+## Investigation Portfolio
+
+### 01. JetBrains Lab
+
+**Platform:** CyberDefenders  
+**Category:** Network Forensics  
+**Primary Tool:** Wireshark  
+**Status:** Completed
+
+A network forensics investigation involving suspicious activity against a JetBrains TeamCity environment.
+
+**Investigation areas:**
+- Network traffic and HTTP analysis.
+- Application vulnerability exploitation.
+- Unauthorized account and token activity.
+- Malicious plugin and webshell investigation.
+- Post-exploitation reconnaissance.
+- Credential file manipulation.
+- Docker container escape attempt analysis.
+
+**Explore the investigation:**
+
+[View JetBrains Lab – Full Investigation Report](CyberDefenders/JetBrains-Lab/README.md)
+
+---
+
+## Tools and Technologies
+
+| Category | Tools |
+|---|---|
+| Network Forensics | Wireshark |
+| Traffic Analysis | HTTP Stream Analysis |
+| Digital Investigation | PCAP Analysis |
+| Documentation | Markdown, Git, GitHub |
+
+## Investigation Approach
+
+My investigation workflow generally follows these stages:
+
+1. **Evidence Acquisition:** Identify and examine the available digital evidence.
+2. **Initial Analysis:** Understand the evidence structure and identify relevant artifacts.
+3. **Investigation:** Apply appropriate forensic techniques and tools.
+4. **Correlation:** Connect artifacts to reconstruct events.
+5. **Findings:** Document observations and security implications.
+6. **Reporting:** Present evidence, methodology, and conclusions.
 
 ## Repository Structure
 
 ```text
-CyberDefenders/
-└── JetBrains-Lab/
-    ├── README.md
-    ├── evidence/
-    └── notes/
+cyberdefenders-jetbrains-lab/
+│
+├── README.md
+│
+└── CyberDefenders/
+    └── JetBrains-Lab/
+        ├── README.md
+        ├── evidence/
+        │   ├── README.md
+        │   └── JET-*.png
+        │
+        └── notes/
+            └── investigation-timeline.md
 ```
+
+## Documentation Principles
+
+- Findings are supported by investigation evidence.
+- Screenshots are embedded wherever they support the analysis.
+- Sensitive information and direct challenge answers are redacted in public reports.
+- Investigation conclusions distinguish confirmed observations from attempted activity.
+- Reports prioritize reproducible methodology and technical clarity.
 
 ---
 
-**Purpose:** Practical documentation of cybersecurity investigations, attack techniques and defensive analysis.
-
-*All investigations are performed in authorized training environments.*
+<p align="center">
+  <strong>Learning through investigation. Building through evidence.</strong>
+</p>
